@@ -1,0 +1,1711 @@
+$date
+	Sat Dec 05 15:27:12 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module csela_kogge_tb $end
+$var wire 1 ! cout $end
+$var wire 32 " sum [31:0] $end
+$var reg 32 # a [31:0] $end
+$var reg 32 $ b [31:0] $end
+$var reg 1 % cin $end
+$scope module kv $end
+$var wire 32 & a [31:0] $end
+$var wire 32 ' b [31:0] $end
+$var wire 1 ( c16 $end
+$var wire 1 ) cin $end
+$var wire 1 ! cout $end
+$var wire 32 * sum [31:0] $end
+$scope module u_low $end
+$var wire 16 + G1 [15:0] $end
+$var wire 16 , G2 [15:0] $end
+$var wire 16 - G3 [15:0] $end
+$var wire 16 . G4 [15:0] $end
+$var wire 16 / P1 [15:0] $end
+$var wire 16 0 P2 [15:0] $end
+$var wire 16 1 P3 [15:0] $end
+$var wire 16 2 a [15:0] $end
+$var wire 16 3 b [15:0] $end
+$var wire 1 ) cin $end
+$var wire 1 ( cout $end
+$var wire 16 4 g0 [15:0] $end
+$var wire 16 5 p0 [15:0] $end
+$var wire 16 6 sum [15:0] $end
+$scope module L1_01 $end
+$var wire 1 7 g_hi $end
+$var wire 1 8 g_lo $end
+$var wire 1 9 g_out $end
+$var wire 1 : p_hi $end
+$upscope $end
+$scope module L1_02 $end
+$var wire 1 ; g_hi $end
+$var wire 1 < g_lo $end
+$var wire 1 = g_out $end
+$var wire 1 > p_hi $end
+$var wire 1 ? p_lo $end
+$var wire 1 @ p_out $end
+$upscope $end
+$scope module L1_03 $end
+$var wire 1 A g_hi $end
+$var wire 1 B g_lo $end
+$var wire 1 C g_out $end
+$var wire 1 D p_hi $end
+$var wire 1 E p_lo $end
+$var wire 1 F p_out $end
+$upscope $end
+$scope module L1_04 $end
+$var wire 1 G g_hi $end
+$var wire 1 H g_lo $end
+$var wire 1 I g_out $end
+$var wire 1 J p_hi $end
+$var wire 1 K p_lo $end
+$var wire 1 L p_out $end
+$upscope $end
+$scope module L1_05 $end
+$var wire 1 M g_hi $end
+$var wire 1 N g_lo $end
+$var wire 1 O g_out $end
+$var wire 1 P p_hi $end
+$var wire 1 Q p_lo $end
+$var wire 1 R p_out $end
+$upscope $end
+$scope module L1_06 $end
+$var wire 1 S g_hi $end
+$var wire 1 T g_lo $end
+$var wire 1 U g_out $end
+$var wire 1 V p_hi $end
+$var wire 1 W p_lo $end
+$var wire 1 X p_out $end
+$upscope $end
+$scope module L1_07 $end
+$var wire 1 Y g_hi $end
+$var wire 1 Z g_lo $end
+$var wire 1 [ g_out $end
+$var wire 1 \ p_hi $end
+$var wire 1 ] p_lo $end
+$var wire 1 ^ p_out $end
+$upscope $end
+$scope module L1_08 $end
+$var wire 1 _ g_hi $end
+$var wire 1 ` g_lo $end
+$var wire 1 a g_out $end
+$var wire 1 b p_hi $end
+$var wire 1 c p_lo $end
+$var wire 1 d p_out $end
+$upscope $end
+$scope module L1_09 $end
+$var wire 1 e g_hi $end
+$var wire 1 f g_lo $end
+$var wire 1 g g_out $end
+$var wire 1 h p_hi $end
+$var wire 1 i p_lo $end
+$var wire 1 j p_out $end
+$upscope $end
+$scope module L1_10 $end
+$var wire 1 k g_hi $end
+$var wire 1 l g_lo $end
+$var wire 1 m g_out $end
+$var wire 1 n p_hi $end
+$var wire 1 o p_lo $end
+$var wire 1 p p_out $end
+$upscope $end
+$scope module L1_11 $end
+$var wire 1 q g_hi $end
+$var wire 1 r g_lo $end
+$var wire 1 s g_out $end
+$var wire 1 t p_hi $end
+$var wire 1 u p_lo $end
+$var wire 1 v p_out $end
+$upscope $end
+$scope module L1_12 $end
+$var wire 1 w g_hi $end
+$var wire 1 x g_lo $end
+$var wire 1 y g_out $end
+$var wire 1 z p_hi $end
+$var wire 1 { p_lo $end
+$var wire 1 | p_out $end
+$upscope $end
+$scope module L1_13 $end
+$var wire 1 } g_hi $end
+$var wire 1 ~ g_lo $end
+$var wire 1 !" g_out $end
+$var wire 1 "" p_hi $end
+$var wire 1 #" p_lo $end
+$var wire 1 $" p_out $end
+$upscope $end
+$scope module L1_14 $end
+$var wire 1 %" g_hi $end
+$var wire 1 &" g_lo $end
+$var wire 1 '" g_out $end
+$var wire 1 (" p_hi $end
+$var wire 1 )" p_lo $end
+$var wire 1 *" p_out $end
+$upscope $end
+$scope module L1_15 $end
+$var wire 1 +" g_hi $end
+$var wire 1 ," g_lo $end
+$var wire 1 -" g_out $end
+$var wire 1 ." p_hi $end
+$var wire 1 /" p_lo $end
+$var wire 1 0" p_out $end
+$upscope $end
+$scope module L2_02 $end
+$var wire 1 1" g_hi $end
+$var wire 1 2" g_lo $end
+$var wire 1 3" g_out $end
+$var wire 1 4" p_hi $end
+$upscope $end
+$scope module L2_03 $end
+$var wire 1 5" g_hi $end
+$var wire 1 6" g_lo $end
+$var wire 1 7" g_out $end
+$var wire 1 8" p_hi $end
+$upscope $end
+$scope module L2_04 $end
+$var wire 1 9" g_hi $end
+$var wire 1 :" g_lo $end
+$var wire 1 ;" g_out $end
+$var wire 1 <" p_hi $end
+$var wire 1 =" p_lo $end
+$var wire 1 >" p_out $end
+$upscope $end
+$scope module L2_05 $end
+$var wire 1 ?" g_hi $end
+$var wire 1 @" g_lo $end
+$var wire 1 A" g_out $end
+$var wire 1 B" p_hi $end
+$var wire 1 C" p_lo $end
+$var wire 1 D" p_out $end
+$upscope $end
+$scope module L2_06 $end
+$var wire 1 E" g_hi $end
+$var wire 1 F" g_lo $end
+$var wire 1 G" g_out $end
+$var wire 1 H" p_hi $end
+$var wire 1 I" p_lo $end
+$var wire 1 J" p_out $end
+$upscope $end
+$scope module L2_07 $end
+$var wire 1 K" g_hi $end
+$var wire 1 L" g_lo $end
+$var wire 1 M" g_out $end
+$var wire 1 N" p_hi $end
+$var wire 1 O" p_lo $end
+$var wire 1 P" p_out $end
+$upscope $end
+$scope module L2_08 $end
+$var wire 1 Q" g_hi $end
+$var wire 1 R" g_lo $end
+$var wire 1 S" g_out $end
+$var wire 1 T" p_hi $end
+$var wire 1 U" p_lo $end
+$var wire 1 V" p_out $end
+$upscope $end
+$scope module L2_09 $end
+$var wire 1 W" g_hi $end
+$var wire 1 X" g_lo $end
+$var wire 1 Y" g_out $end
+$var wire 1 Z" p_hi $end
+$var wire 1 [" p_lo $end
+$var wire 1 \" p_out $end
+$upscope $end
+$scope module L2_10 $end
+$var wire 1 ]" g_hi $end
+$var wire 1 ^" g_lo $end
+$var wire 1 _" g_out $end
+$var wire 1 `" p_hi $end
+$var wire 1 a" p_lo $end
+$var wire 1 b" p_out $end
+$upscope $end
+$scope module L2_11 $end
+$var wire 1 c" g_hi $end
+$var wire 1 d" g_lo $end
+$var wire 1 e" g_out $end
+$var wire 1 f" p_hi $end
+$var wire 1 g" p_lo $end
+$var wire 1 h" p_out $end
+$upscope $end
+$scope module L2_12 $end
+$var wire 1 i" g_hi $end
+$var wire 1 j" g_lo $end
+$var wire 1 k" g_out $end
+$var wire 1 l" p_hi $end
+$var wire 1 m" p_lo $end
+$var wire 1 n" p_out $end
+$upscope $end
+$scope module L2_13 $end
+$var wire 1 o" g_hi $end
+$var wire 1 p" g_lo $end
+$var wire 1 q" g_out $end
+$var wire 1 r" p_hi $end
+$var wire 1 s" p_lo $end
+$var wire 1 t" p_out $end
+$upscope $end
+$scope module L2_14 $end
+$var wire 1 u" g_hi $end
+$var wire 1 v" g_lo $end
+$var wire 1 w" g_out $end
+$var wire 1 x" p_hi $end
+$var wire 1 y" p_lo $end
+$var wire 1 z" p_out $end
+$upscope $end
+$scope module L2_15 $end
+$var wire 1 {" g_hi $end
+$var wire 1 |" g_lo $end
+$var wire 1 }" g_out $end
+$var wire 1 ~" p_hi $end
+$var wire 1 !# p_lo $end
+$var wire 1 "# p_out $end
+$upscope $end
+$scope module L3_04 $end
+$var wire 1 ## g_hi $end
+$var wire 1 $# g_lo $end
+$var wire 1 %# g_out $end
+$var wire 1 &# p_hi $end
+$upscope $end
+$scope module L3_05 $end
+$var wire 1 '# g_hi $end
+$var wire 1 (# g_lo $end
+$var wire 1 )# g_out $end
+$var wire 1 *# p_hi $end
+$upscope $end
+$scope module L3_06 $end
+$var wire 1 +# g_hi $end
+$var wire 1 ,# g_lo $end
+$var wire 1 -# g_out $end
+$var wire 1 .# p_hi $end
+$upscope $end
+$scope module L3_07 $end
+$var wire 1 /# g_hi $end
+$var wire 1 0# g_lo $end
+$var wire 1 1# g_out $end
+$var wire 1 2# p_hi $end
+$upscope $end
+$scope module L3_08 $end
+$var wire 1 3# g_hi $end
+$var wire 1 4# g_lo $end
+$var wire 1 5# g_out $end
+$var wire 1 6# p_hi $end
+$var wire 1 7# p_lo $end
+$var wire 1 8# p_out $end
+$upscope $end
+$scope module L3_09 $end
+$var wire 1 9# g_hi $end
+$var wire 1 :# g_lo $end
+$var wire 1 ;# g_out $end
+$var wire 1 <# p_hi $end
+$var wire 1 =# p_lo $end
+$var wire 1 ># p_out $end
+$upscope $end
+$scope module L3_10 $end
+$var wire 1 ?# g_hi $end
+$var wire 1 @# g_lo $end
+$var wire 1 A# g_out $end
+$var wire 1 B# p_hi $end
+$var wire 1 C# p_lo $end
+$var wire 1 D# p_out $end
+$upscope $end
+$scope module L3_11 $end
+$var wire 1 E# g_hi $end
+$var wire 1 F# g_lo $end
+$var wire 1 G# g_out $end
+$var wire 1 H# p_hi $end
+$var wire 1 I# p_lo $end
+$var wire 1 J# p_out $end
+$upscope $end
+$scope module L3_12 $end
+$var wire 1 K# g_hi $end
+$var wire 1 L# g_lo $end
+$var wire 1 M# g_out $end
+$var wire 1 N# p_hi $end
+$var wire 1 O# p_lo $end
+$var wire 1 P# p_out $end
+$upscope $end
+$scope module L3_13 $end
+$var wire 1 Q# g_hi $end
+$var wire 1 R# g_lo $end
+$var wire 1 S# g_out $end
+$var wire 1 T# p_hi $end
+$var wire 1 U# p_lo $end
+$var wire 1 V# p_out $end
+$upscope $end
+$scope module L3_14 $end
+$var wire 1 W# g_hi $end
+$var wire 1 X# g_lo $end
+$var wire 1 Y# g_out $end
+$var wire 1 Z# p_hi $end
+$var wire 1 [# p_lo $end
+$var wire 1 \# p_out $end
+$upscope $end
+$scope module L3_15 $end
+$var wire 1 ]# g_hi $end
+$var wire 1 ^# g_lo $end
+$var wire 1 _# g_out $end
+$var wire 1 `# p_hi $end
+$var wire 1 a# p_lo $end
+$var wire 1 b# p_out $end
+$upscope $end
+$scope module L4_08 $end
+$var wire 1 c# g_hi $end
+$var wire 1 d# g_lo $end
+$var wire 1 e# g_out $end
+$var wire 1 f# p_hi $end
+$upscope $end
+$scope module L4_09 $end
+$var wire 1 g# g_hi $end
+$var wire 1 h# g_lo $end
+$var wire 1 i# g_out $end
+$var wire 1 j# p_hi $end
+$upscope $end
+$scope module L4_10 $end
+$var wire 1 k# g_hi $end
+$var wire 1 l# g_lo $end
+$var wire 1 m# g_out $end
+$var wire 1 n# p_hi $end
+$upscope $end
+$scope module L4_11 $end
+$var wire 1 o# g_hi $end
+$var wire 1 p# g_lo $end
+$var wire 1 q# g_out $end
+$var wire 1 r# p_hi $end
+$upscope $end
+$scope module L4_12 $end
+$var wire 1 s# g_hi $end
+$var wire 1 t# g_lo $end
+$var wire 1 u# g_out $end
+$var wire 1 v# p_hi $end
+$upscope $end
+$scope module L4_13 $end
+$var wire 1 w# g_hi $end
+$var wire 1 x# g_lo $end
+$var wire 1 y# g_out $end
+$var wire 1 z# p_hi $end
+$upscope $end
+$scope module L4_14 $end
+$var wire 1 {# g_hi $end
+$var wire 1 |# g_lo $end
+$var wire 1 }# g_out $end
+$var wire 1 ~# p_hi $end
+$upscope $end
+$scope module L4_15 $end
+$var wire 1 !$ g_hi $end
+$var wire 1 "$ g_lo $end
+$var wire 1 #$ g_out $end
+$var wire 1 $$ p_hi $end
+$upscope $end
+$upscope $end
+$scope module u_high $end
+$var wire 16 %$ a [15:0] $end
+$var wire 16 &$ b [15:0] $end
+$var wire 1 '$ c12 $end
+$var wire 1 ($ c4 $end
+$var wire 1 )$ c8 $end
+$var wire 1 ( cin $end
+$var wire 1 ! cout $end
+$var wire 16 *$ sum [15:0] $end
+$scope module rca0 $end
+$var wire 4 +$ a [3:0] $end
+$var wire 4 ,$ b [3:0] $end
+$var wire 1 -$ c1 $end
+$var wire 1 .$ c2 $end
+$var wire 1 /$ c3 $end
+$var wire 1 ( cin $end
+$var wire 1 ($ cout $end
+$var wire 4 0$ sum [3:0] $end
+$scope module fa0 $end
+$var wire 1 1$ a $end
+$var wire 1 2$ b $end
+$var wire 1 ( cin $end
+$var wire 1 -$ cout $end
+$var wire 1 3$ sum $end
+$upscope $end
+$scope module fa1 $end
+$var wire 1 4$ a $end
+$var wire 1 5$ b $end
+$var wire 1 -$ cin $end
+$var wire 1 .$ cout $end
+$var wire 1 6$ sum $end
+$upscope $end
+$scope module fa2 $end
+$var wire 1 7$ a $end
+$var wire 1 8$ b $end
+$var wire 1 .$ cin $end
+$var wire 1 /$ cout $end
+$var wire 1 9$ sum $end
+$upscope $end
+$scope module fa3 $end
+$var wire 1 :$ a $end
+$var wire 1 ;$ b $end
+$var wire 1 /$ cin $end
+$var wire 1 ($ cout $end
+$var wire 1 <$ sum $end
+$upscope $end
+$upscope $end
+$scope module csel1 $end
+$var wire 4 =$ a [3:0] $end
+$var wire 4 >$ b [3:0] $end
+$var wire 1 ($ cin $end
+$var wire 1 )$ cout $end
+$var wire 1 ?$ cout0 $end
+$var wire 1 @$ cout1 $end
+$var wire 4 A$ sum [3:0] $end
+$var wire 4 B$ sum0 [3:0] $end
+$var wire 4 C$ sum1 [3:0] $end
+$scope module rca0 $end
+$var wire 4 D$ a [3:0] $end
+$var wire 4 E$ b [3:0] $end
+$var wire 1 F$ c1 $end
+$var wire 1 G$ c2 $end
+$var wire 1 H$ c3 $end
+$var wire 1 I$ cin $end
+$var wire 1 ?$ cout $end
+$var wire 4 J$ sum [3:0] $end
+$scope module fa0 $end
+$var wire 1 K$ a $end
+$var wire 1 L$ b $end
+$var wire 1 I$ cin $end
+$var wire 1 F$ cout $end
+$var wire 1 M$ sum $end
+$upscope $end
+$scope module fa1 $end
+$var wire 1 N$ a $end
+$var wire 1 O$ b $end
+$var wire 1 F$ cin $end
+$var wire 1 G$ cout $end
+$var wire 1 P$ sum $end
+$upscope $end
+$scope module fa2 $end
+$var wire 1 Q$ a $end
+$var wire 1 R$ b $end
+$var wire 1 G$ cin $end
+$var wire 1 H$ cout $end
+$var wire 1 S$ sum $end
+$upscope $end
+$scope module fa3 $end
+$var wire 1 T$ a $end
+$var wire 1 U$ b $end
+$var wire 1 H$ cin $end
+$var wire 1 ?$ cout $end
+$var wire 1 V$ sum $end
+$upscope $end
+$upscope $end
+$scope module rca1 $end
+$var wire 4 W$ a [3:0] $end
+$var wire 4 X$ b [3:0] $end
+$var wire 1 Y$ c1 $end
+$var wire 1 Z$ c2 $end
+$var wire 1 [$ c3 $end
+$var wire 1 \$ cin $end
+$var wire 1 @$ cout $end
+$var wire 4 ]$ sum [3:0] $end
+$scope module fa0 $end
+$var wire 1 ^$ a $end
+$var wire 1 _$ b $end
+$var wire 1 \$ cin $end
+$var wire 1 Y$ cout $end
+$var wire 1 `$ sum $end
+$upscope $end
+$scope module fa1 $end
+$var wire 1 a$ a $end
+$var wire 1 b$ b $end
+$var wire 1 Y$ cin $end
+$var wire 1 Z$ cout $end
+$var wire 1 c$ sum $end
+$upscope $end
+$scope module fa2 $end
+$var wire 1 d$ a $end
+$var wire 1 e$ b $end
+$var wire 1 Z$ cin $end
+$var wire 1 [$ cout $end
+$var wire 1 f$ sum $end
+$upscope $end
+$scope module fa3 $end
+$var wire 1 g$ a $end
+$var wire 1 h$ b $end
+$var wire 1 [$ cin $end
+$var wire 1 @$ cout $end
+$var wire 1 i$ sum $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module csel2 $end
+$var wire 4 j$ a [3:0] $end
+$var wire 4 k$ b [3:0] $end
+$var wire 1 )$ cin $end
+$var wire 1 '$ cout $end
+$var wire 1 l$ cout0 $end
+$var wire 1 m$ cout1 $end
+$var wire 4 n$ sum [3:0] $end
+$var wire 4 o$ sum0 [3:0] $end
+$var wire 4 p$ sum1 [3:0] $end
+$scope module rca0 $end
+$var wire 4 q$ a [3:0] $end
+$var wire 4 r$ b [3:0] $end
+$var wire 1 s$ c1 $end
+$var wire 1 t$ c2 $end
+$var wire 1 u$ c3 $end
+$var wire 1 v$ cin $end
+$var wire 1 l$ cout $end
+$var wire 4 w$ sum [3:0] $end
+$scope module fa0 $end
+$var wire 1 x$ a $end
+$var wire 1 y$ b $end
+$var wire 1 v$ cin $end
+$var wire 1 s$ cout $end
+$var wire 1 z$ sum $end
+$upscope $end
+$scope module fa1 $end
+$var wire 1 {$ a $end
+$var wire 1 |$ b $end
+$var wire 1 s$ cin $end
+$var wire 1 t$ cout $end
+$var wire 1 }$ sum $end
+$upscope $end
+$scope module fa2 $end
+$var wire 1 ~$ a $end
+$var wire 1 !% b $end
+$var wire 1 t$ cin $end
+$var wire 1 u$ cout $end
+$var wire 1 "% sum $end
+$upscope $end
+$scope module fa3 $end
+$var wire 1 #% a $end
+$var wire 1 $% b $end
+$var wire 1 u$ cin $end
+$var wire 1 l$ cout $end
+$var wire 1 %% sum $end
+$upscope $end
+$upscope $end
+$scope module rca1 $end
+$var wire 4 &% a [3:0] $end
+$var wire 4 '% b [3:0] $end
+$var wire 1 (% c1 $end
+$var wire 1 )% c2 $end
+$var wire 1 *% c3 $end
+$var wire 1 +% cin $end
+$var wire 1 m$ cout $end
+$var wire 4 ,% sum [3:0] $end
+$scope module fa0 $end
+$var wire 1 -% a $end
+$var wire 1 .% b $end
+$var wire 1 +% cin $end
+$var wire 1 (% cout $end
+$var wire 1 /% sum $end
+$upscope $end
+$scope module fa1 $end
+$var wire 1 0% a $end
+$var wire 1 1% b $end
+$var wire 1 (% cin $end
+$var wire 1 )% cout $end
+$var wire 1 2% sum $end
+$upscope $end
+$scope module fa2 $end
+$var wire 1 3% a $end
+$var wire 1 4% b $end
+$var wire 1 )% cin $end
+$var wire 1 *% cout $end
+$var wire 1 5% sum $end
+$upscope $end
+$scope module fa3 $end
+$var wire 1 6% a $end
+$var wire 1 7% b $end
+$var wire 1 *% cin $end
+$var wire 1 m$ cout $end
+$var wire 1 8% sum $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module csel3 $end
+$var wire 4 9% a [3:0] $end
+$var wire 4 :% b [3:0] $end
+$var wire 1 '$ cin $end
+$var wire 1 ! cout $end
+$var wire 1 ;% cout0 $end
+$var wire 1 <% cout1 $end
+$var wire 4 =% sum [3:0] $end
+$var wire 4 >% sum0 [3:0] $end
+$var wire 4 ?% sum1 [3:0] $end
+$scope module rca0 $end
+$var wire 4 @% a [3:0] $end
+$var wire 4 A% b [3:0] $end
+$var wire 1 B% c1 $end
+$var wire 1 C% c2 $end
+$var wire 1 D% c3 $end
+$var wire 1 E% cin $end
+$var wire 1 ;% cout $end
+$var wire 4 F% sum [3:0] $end
+$scope module fa0 $end
+$var wire 1 G% a $end
+$var wire 1 H% b $end
+$var wire 1 E% cin $end
+$var wire 1 B% cout $end
+$var wire 1 I% sum $end
+$upscope $end
+$scope module fa1 $end
+$var wire 1 J% a $end
+$var wire 1 K% b $end
+$var wire 1 B% cin $end
+$var wire 1 C% cout $end
+$var wire 1 L% sum $end
+$upscope $end
+$scope module fa2 $end
+$var wire 1 M% a $end
+$var wire 1 N% b $end
+$var wire 1 C% cin $end
+$var wire 1 D% cout $end
+$var wire 1 O% sum $end
+$upscope $end
+$scope module fa3 $end
+$var wire 1 P% a $end
+$var wire 1 Q% b $end
+$var wire 1 D% cin $end
+$var wire 1 ;% cout $end
+$var wire 1 R% sum $end
+$upscope $end
+$upscope $end
+$scope module rca1 $end
+$var wire 4 S% a [3:0] $end
+$var wire 4 T% b [3:0] $end
+$var wire 1 U% c1 $end
+$var wire 1 V% c2 $end
+$var wire 1 W% c3 $end
+$var wire 1 X% cin $end
+$var wire 1 <% cout $end
+$var wire 4 Y% sum [3:0] $end
+$scope module fa0 $end
+$var wire 1 Z% a $end
+$var wire 1 [% b $end
+$var wire 1 X% cin $end
+$var wire 1 U% cout $end
+$var wire 1 \% sum $end
+$upscope $end
+$scope module fa1 $end
+$var wire 1 ]% a $end
+$var wire 1 ^% b $end
+$var wire 1 U% cin $end
+$var wire 1 V% cout $end
+$var wire 1 _% sum $end
+$upscope $end
+$scope module fa2 $end
+$var wire 1 `% a $end
+$var wire 1 a% b $end
+$var wire 1 V% cin $end
+$var wire 1 W% cout $end
+$var wire 1 b% sum $end
+$upscope $end
+$scope module fa3 $end
+$var wire 1 c% a $end
+$var wire 1 d% b $end
+$var wire 1 W% cin $end
+$var wire 1 <% cout $end
+$var wire 1 e% sum $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0e%
+0d%
+0c%
+0b%
+0a%
+0`%
+0_%
+0^%
+0]%
+1\%
+0[%
+0Z%
+b1 Y%
+1X%
+0W%
+0V%
+0U%
+b0 T%
+b0 S%
+0R%
+0Q%
+0P%
+0O%
+0N%
+0M%
+0L%
+0K%
+0J%
+0I%
+0H%
+0G%
+b0 F%
+0E%
+0D%
+0C%
+0B%
+b0 A%
+b0 @%
+b1 ?%
+b0 >%
+b0 =%
+0<%
+0;%
+b0 :%
+b0 9%
+08%
+07%
+06%
+05%
+04%
+03%
+02%
+01%
+00%
+1/%
+0.%
+0-%
+b1 ,%
+1+%
+0*%
+0)%
+0(%
+b0 '%
+b0 &%
+0%%
+0$%
+0#%
+0"%
+0!%
+0~$
+0}$
+0|$
+0{$
+0z$
+0y$
+0x$
+b0 w$
+0v$
+0u$
+0t$
+0s$
+b0 r$
+b0 q$
+b1 p$
+b0 o$
+b0 n$
+0m$
+0l$
+b0 k$
+b0 j$
+0i$
+0h$
+0g$
+0f$
+0e$
+0d$
+0c$
+0b$
+0a$
+1`$
+0_$
+0^$
+b1 ]$
+1\$
+0[$
+0Z$
+0Y$
+b0 X$
+b0 W$
+0V$
+0U$
+0T$
+0S$
+0R$
+0Q$
+0P$
+0O$
+0N$
+0M$
+0L$
+0K$
+b0 J$
+0I$
+0H$
+0G$
+0F$
+b0 E$
+b0 D$
+b1 C$
+b0 B$
+b0 A$
+0@$
+0?$
+b0 >$
+b0 =$
+0<$
+0;$
+0:$
+09$
+08$
+07$
+06$
+05$
+04$
+03$
+02$
+01$
+b0 0$
+0/$
+0.$
+0-$
+b0 ,$
+b0 +$
+b0 *$
+0)$
+0($
+0'$
+b0 &$
+b0 %$
+0$$
+0#$
+0"$
+0!$
+0~#
+0}#
+0|#
+0{#
+0z#
+0y#
+0x#
+0w#
+0v#
+0u#
+1t#
+0s#
+0r#
+0q#
+1p#
+0o#
+0n#
+0m#
+1l#
+0k#
+0j#
+0i#
+1h#
+0g#
+0f#
+0e#
+1d#
+0c#
+0b#
+0a#
+0`#
+0_#
+0^#
+0]#
+0\#
+0[#
+0Z#
+0Y#
+0X#
+0W#
+0V#
+0U#
+0T#
+0S#
+0R#
+0Q#
+0P#
+0O#
+0N#
+0M#
+0L#
+0K#
+0J#
+0I#
+0H#
+0G#
+0F#
+0E#
+0D#
+0C#
+0B#
+0A#
+0@#
+0?#
+0>#
+0=#
+0<#
+0;#
+0:#
+09#
+08#
+07#
+06#
+05#
+14#
+03#
+02#
+01#
+10#
+0/#
+0.#
+0-#
+1,#
+0+#
+0*#
+0)#
+1(#
+0'#
+0&#
+1%#
+1$#
+1##
+0"#
+0!#
+0~"
+0}"
+0|"
+0{"
+0z"
+0y"
+0x"
+0w"
+0v"
+0u"
+0t"
+0s"
+0r"
+0q"
+0p"
+0o"
+0n"
+0m"
+0l"
+0k"
+0j"
+0i"
+0h"
+0g"
+0f"
+0e"
+0d"
+0c"
+0b"
+0a"
+0`"
+0_"
+0^"
+0]"
+0\"
+0["
+0Z"
+0Y"
+0X"
+0W"
+0V"
+0U"
+0T"
+0S"
+0R"
+0Q"
+0P"
+0O"
+0N"
+0M"
+0L"
+0K"
+0J"
+0I"
+0H"
+0G"
+1F"
+0E"
+0D"
+0C"
+0B"
+0A"
+1@"
+0?"
+0>"
+1="
+0<"
+1;"
+0:"
+19"
+08"
+17"
+16"
+15"
+14"
+13"
+12"
+01"
+00"
+0/"
+0."
+0-"
+0,"
+0+"
+0*"
+0)"
+0("
+0'"
+0&"
+0%"
+0$"
+0#"
+0""
+0!"
+0~
+0}
+0|
+0{
+0z
+0y
+0x
+0w
+0v
+0u
+0t
+0s
+0r
+0q
+0p
+0o
+0n
+0m
+0l
+0k
+0j
+0i
+0h
+0g
+0f
+0e
+0d
+0c
+0b
+0a
+0`
+0_
+0^
+0]
+0\
+0[
+0Z
+0Y
+0X
+0W
+0V
+0U
+0T
+0S
+0R
+0Q
+0P
+0O
+1N
+0M
+0L
+0K
+0J
+1I
+1H
+1G
+0F
+1E
+0D
+1C
+0B
+1A
+1@
+1?
+1>
+0=
+0<
+0;
+1:
+19
+18
+07
+b111000 6
+b111 5
+b11001 4
+b11110 3
+b11001 2
+b0zzzzzzzz 1
+b0zzzz 0
+b1zz /
+b11111 .
+b11111 -
+b11111 ,
+b11011 +
+b111000 *
+1)
+0(
+b11110 '
+b11001 &
+1%
+b11110 $
+b11001 #
+b111000 "
+0!
+$end
+#20000
+0p#
+00#
+0h#
+0l#
+07"
+0,#
+0(#
+0t#
+b0 .
+0d#
+03"
+06"
+0%#
+b0 -
+0$#
+09
+0##
+04#
+02"
+0;"
+b0 ,
+08
+05"
+0@"
+09"
+0F"
+18"
+1C"
+1H"
+1U"
+1N"
+1["
+1f"
+1s"
+0C
+0I
+b0 +
+1F
+1X
+1^
+1v
+b1000110011zz /
+b110011101111 "
+b110011101111 *
+b110011101111 6
+0A
+0G
+0H
+0N
+1D
+1K
+1P
+1V
+1W
+1\
+1]
+1c
+1n
+1t
+1u
+1{
+b0 4
+b110011101110 5
+b11001010 3
+b110000100100 2
+b11001010 $
+b11001010 '
+b110000100100 #
+b110000100100 &
+#40000
+1x#
+1h#
+1)#
+1m#
+1q#
+1(#
+1t#
+1'#
+1:#
+1k#
+1o#
+16"
+1%#
+b110000111111 .
+1d#
+1l#
+1p#
+10#
+1A"
+1A#
+1G#
+1$#
+19
+1##
+14#
+b110000111111 -
+1,#
+17"
+1?#
+1X#
+1E#
+1^#
+12"
+1;"
+13"
+15"
+1@"
+1_"
+1e"
+b110000111111 ,
+18
+11"
+1:"
+1C
+1]"
+1j"
+1c"
+1p"
+04"
+0="
+08"
+0C"
+1<"
+1I"
+1B"
+1O"
+0H"
+0U"
+0N"
+0["
+0f"
+0s"
+1=
+1m
+1s
+b110000001111 +
+0@
+0F
+1L
+1R
+0X
+0^
+0v
+b1100zz /
+b1100001000100 "
+b1100001000100 *
+b1100001000100 6
+1;
+1B
+1k
+1q
+1r
+1x
+0>
+0E
+1J
+1Q
+0V
+0\
+0]
+0c
+0n
+0t
+0u
+0{
+b110000000101 4
+b111011 5
+b110000011111 3
+b110000011111 $
+b110000011111 '
+#60000
+0e#
+0i#
+0t#
+0x#
+0c#
+0g#
+19$
+0d#
+0%#
+0)#
+05#
+0;#
+1.$
+0$#
+b110000000000 .
+0h#
+0l#
+0p#
+00#
+0##
+04#
+0'#
+0:#
+0,#
+02"
+b110000000000 -
+0(#
+07"
+0;"
+0A"
+16#
+1O#
+1<#
+1U#
+03"
+08
+b110000000000 ,
+06"
+05"
+0@"
+1V"
+1\"
+b110000zzzz 0
+01"
+0:"
+1-$
+06$
+b100 *$
+b100 0$
+09
+0C
+0<"
+0I"
+0B"
+0O"
+1H"
+1U"
+1N"
+1["
+1T"
+1a"
+1Z"
+1g"
+0=
+b110000000000 +
+0L
+0R
+1X
+1^
+1d
+1j
+b11110000zz /
+b1001001001111100001 "
+b1001001001111100001 *
+b1001001111100001 6
+0;
+0B
+0q
+0x
+12$
+15$
+0:
+0?
+0D
+0J
+0K
+0Q
+1V
+1\
+1]
+1b
+1c
+1h
+1i
+1o
+1t
+1{
+1."
+b10000000000 4
+11$
+b11 ,$
+b1000101111100000 5
+b1 +$
+b110101000000 3
+b11 &$
+b1000011010100000 2
+b1 %$
+b110000110101000000 $
+b110000110101000000 '
+b11000011010100000 #
+b11000011010100000 &
+#80000
+1"$
+1!
+1}#
+11#
+1'$
+1(
+1q#
+1x#
+1p#
+1)$
+1|#
+1e#
+1i#
+1u#
+1y#
+1#$
+0o#
+1)#
+10#
+1@$
+1m$
+1<%
+1-#
+0w#
+0!$
+0k#
+0G#
+1t#
+17"
+1h#
+1l#
+1f#
+1j#
+1n#
+1r#
+1v#
+0S#
+1z#
+1~#
+0_#
+1$$
+0A#
+0E#
+0^#
+1%#
+1(#
+1[$
+1*%
+1W%
+1.$
+1,#
+18#
+1>#
+1D#
+1J#
+1P#
+0Q#
+1V#
+1\#
+1b#
+b11111111zzzzzzzz 1
+0?#
+0X#
+0e"
+b1111111111111111 .
+1d#
+16"
+06$
+13"
+1&#
+17#
+1.#
+1C#
+1*#
+1=#
+12#
+1I#
+1B#
+1[#
+1H#
+1a#
+1N#
+0q"
+1T#
+1Z#
+1`#
+0_"
+0c"
+0p"
+b11111111 -
+1$#
+19
+1($
+1Z$
+1)%
+1V%
+1-$
+1>"
+1J"
+1D"
+1P"
+1b"
+1h"
+1n"
+1t"
+1z"
+1"#
+b111111111111zzzz 0
+0]"
+0j"
+0s
+b1111 ,
+12"
+b0 A$
+b0 n$
+b0 =%
+03$
+14"
+1="
+18"
+1C"
+1<"
+1I"
+1B"
+1O"
+1`"
+1m"
+1f"
+1s"
+1l"
+1y"
+1r"
+1!#
+1x"
+1~"
+0m
+b11 +
+18
+09$
+1/$
+0<$
+b0 *$
+b0 0$
+1M$
+1P$
+1S$
+1V$
+b1111 B$
+b1111 J$
+0`$
+1Y$
+0c$
+0f$
+0i$
+b0 C$
+b0 ]$
+1z$
+1}$
+1"%
+1%%
+b1111 o$
+b1111 w$
+0/%
+1(%
+02%
+05%
+08%
+b0 p$
+b0 ,%
+1I%
+1L%
+1O%
+1R%
+b1111 >%
+b1111 F%
+0\%
+1U%
+0_%
+0b%
+0e%
+b0 ?%
+b0 Y%
+1@
+1F
+1L
+1R
+1p
+1v
+1|
+1$"
+1*"
+10"
+b11111111111111zz /
+0k
+0r
+02$
+05$
+1:
+1>
+1?
+1D
+1E
+1J
+1K
+1Q
+1n
+1u
+1z
+1""
+1#"
+1("
+1)"
+1/"
+b1 4
+14$
+17$
+1:$
+1K$
+1N$
+1Q$
+1T$
+1^$
+1a$
+1d$
+1g$
+1x$
+1{$
+1~$
+1#%
+1-%
+10%
+13%
+16%
+1G%
+1J%
+1M%
+1P%
+1Z%
+1]%
+1`%
+1c%
+b0 ,$
+b1111111111111110 5
+b1111 +$
+b1111 =$
+b1111 D$
+b1111 W$
+b1111 j$
+b1111 q$
+b1111 &%
+b1111 9%
+b1111 @%
+b1111 S%
+b0 "
+b0 *
+b0 6
+b1 3
+b0 &$
+b1111111111111111 2
+b1111111111111111 %$
+0%
+0)
+b1 $
+b1 '
+b11111111111111111111111111111111 #
+b11111111111111111111111111111111 &
+#100000
